@@ -1,0 +1,27 @@
+{
+    "version": "2.32.1",
+    "description": "Terminal emulator supporting SSH, Telnet and Rlogin",
+    "homepage": "https://github.com/kmiya-culti/RLogin",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/kmiya-culti/RLogin/releases/download/2.32.1/rlogin_x64.zip",
+            "hash": "3d36a35d960edeae6a63b1b9ade6f18b6564e887a686177f64dd30c3e667ae0f"
+        }
+    },
+    "bin": "RLogin.exe",
+    "shortcuts": [
+        [
+            "RLogin.exe",
+            "RLogin"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/kmiya-culti/RLogin/releases/download/$version/rlogin_x64.zip"
+            }
+        }
+    }
+}
